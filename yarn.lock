@@ -1709,12 +1709,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/chrome@npm:^0.3.7":
-  version: 0.3.7
-  resolution: "@types/chrome@npm:0.3.7"
+"@types/chrome@npm:^0.3.9":
+  version: 0.3.9
+  resolution: "@types/chrome@npm:0.3.9"
   dependencies:
     "@types/har-format": "npm:*"
-  checksum: 10c0/5019eec11d621f1bdc2152ab2566fac5ddbbdf7511f1d5efb560037c41e8e54fdf5f73fd253c61bdb7ac6c251f0d2962fe671af22b1ff50011c8dd396d20f95b
+  checksum: 10c0/d1b779dee95f2bf36ccf0980aefa77c4855fdb6a9049faaca8811f61327fef2ff8d4f8ad57b92236b891896ab684cd681f7ffcb6545f3ac3d50825a22292eeca
   languageName: node
   linkType: hard
 
@@ -2858,7 +2858,7 @@ __metadata:
   resolution: "instagram-pic-enlarger@workspace:."
   dependencies:
     "@playwright/test": "npm:^1.65.1"
-    "@types/chrome": "npm:^0.3.7"
+    "@types/chrome": "npm:^0.3.9"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^26.6.3"
     esbuild: "npm:^0.28.2"
