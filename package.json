@@ -24,7 +24,7 @@
     "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
     "ts-jest": "^29.4.15",
-    "typescript": "7.1.2"
+    "typescript": "6.0.3"
   },
   "resolutions": {
     "glob": "^15.0.0",
