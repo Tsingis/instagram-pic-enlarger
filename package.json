@@ -21,7 +21,7 @@
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "oxfmt": "^0.84.0",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "oxlint-tsgolint": "^7.1.2000",
     "ts-jest": "^29.4.15",
     "typescript": "6.0.3"
